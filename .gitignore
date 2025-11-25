@@ -19,6 +19,7 @@ Release/
 # Node
 ClientApp/node_modules/
 ClientApp/dist/
+ClientApp/.angular/cache
 
 # Environment files (sensitive)
 *.env
