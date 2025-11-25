@@ -1,0 +1,27 @@
+# Build stuff
+bin/
+obj/
+Debug/
+Release/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+
+# Logs
+*.log
+
+# Node
+ClientApp/node_modules/
+ClientApp/dist/
+
+# Environment files (sensitive)
+*.env
+
+# Publish output
+publish/
