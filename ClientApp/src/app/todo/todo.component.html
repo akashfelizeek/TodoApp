@@ -1,0 +1,20 @@
+<div class="todo-wrapper" style="max-width:700px;margin:24px auto;">
+    <h3>Todo List</h3>
+
+    <div style="display:flex;gap:8px;margin-bottom:12px;">
+        <input [(ngModel)]="newTitle" placeholder="Add new todo" class="form-control" />
+        <button (click)="add()" class="btn btn-primary">Add</button>
+    </div>
+
+    <ul class="list-group">
+        <li *ngFor="let t of todos" class="list-group-item d-flex justify-content-between align-items-center">
+            <div>
+                <input type="checkbox" [checked]="t.isDone" (change)="toggle(t)" />
+                <span [style.textDecoration]="t.isDone ? 'line-through' : 'none'" style="margin-left:8px;">
+                    {{ t.title }}
+                </span>
+            </div>
+            <button class="btn btn-sm btn-danger" (click)="remove(t.id)">Delete</button>
+        </li>
+    </ul>
+</div>

@@ -100,7 +100,7 @@ namespace MyProject.Controllers   // 👈 same project namespace here
         // PUT: api/todo/1
         // Body: { "id": 1, "title": "Updated title", "isDone": true }
         [HttpPut("{id:int}")]
-        public IActionResult Update(int id, TodoItem updated)
+        public ActionResult<TodoItem> Update(int id, TodoItem updated)
         {
             if (string.IsNullOrWhiteSpace(updated.Title))
                 return BadRequest("Title is required.");
@@ -115,7 +115,7 @@ namespace MyProject.Controllers   // 👈 same project namespace here
             existing.IsDone = updated.IsDone;
 
             SaveTodos(items);
-            return NoContent(); // 204
+            return Ok(existing);
         }
 
         // DELETE: api/todo/1
